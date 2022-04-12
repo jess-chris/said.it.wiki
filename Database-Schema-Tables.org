@@ -59,7 +59,8 @@
 |COLUMN|DATA TYPE|DETAILS|
 |id|Integer|PK, Not null|
 |user_id|Integer| Not null, FK|
-|post_id|Integer| Not null, FK|
+|post_id|Integer| FK|
+|comment_id|Integer| |
 |vote_score|Integer| |
 |created_at|Timestamp|Not null|
 |updated_at|Timestamp|Not null|
