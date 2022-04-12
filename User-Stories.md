@@ -1,7 +1,3 @@
-# User Stories
-
-
-
 ## Communities
 >
 * As a logged in user I can create a community that has not already been created.
