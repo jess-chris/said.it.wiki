@@ -15,12 +15,14 @@
  * Users can see posts by other users inside of a community or main page.
  * Logged in users can edit their posts they have previously made.
  * Logged in users can delete their posts.
+ * Users that have text to speech enabled can press a button to hear the post.
 
 # Comments 
  * Logged in users can create a comment on any post.
  * Users can see comments left on a post by other users.
  * Logged in users who created the comment can edit their comment.
  * Logged in users can delete their comments.
+ * Users that have text to speech enabled can press a button to hear the comment.
 
 # Votes
  * Logged in users can 'upvote' or 'downvote' a post or comment.
