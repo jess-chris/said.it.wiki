@@ -1,0 +1,78 @@
+** Users
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|username|String|Unique, Not null|
+|hashed_password|String|Not null|
+|email|String|Unique, Not null|
+|profile_image|String| |
+|created_at|Timestamp|Not null|
+|updated_at|Timestamp|Not null|
+
+** Communities
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|name|String(40)|Unique, Not null|
+|owner|String|Not null, FK|
+|members|Integer|Not null|
+|member_title|String(30)|Not null|
+|community_image|String| |
+|community_info|Text|Not null|
+|created_at|Timestamp|Not null|
+
+- owner references user table
+
+** Community_Users
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|user_id|Integer|Not null, FK|
+|community_id|Integer|Not null, FK|
+|role|String(30)|Not null|
+
+
+- community_id references communities table
+- user_id references users table
+
+** Posts
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|community_id|Integer|Not null, FK|
+|user_id|Integer|Not null, FK|
+|content|Text|Not null|
+|vote_score|Integer| |
+|created_at|Timestamp|Not null|
+|updated_at|Timestamp|Not null|
+
+- community_id references communities table
+- user_id references users table
+
+** Post_Votes
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|user_id|Integer| Not null, FK|
+|post_id|Integer| Not null, FK|
+|vote_type|Boolean|Not null|
+
+- user_id references users table
+- post_id references posts table
+
+** Comments
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|user_id|Integer| Not null, FK|
+|post_id|Integer| Not null, FK|
+|vote_score|Integer| |
+|created_at|Timestamp|Not null|
+|updated_at|Timestamp|Not null|
+
+- user_id references users table
+- post_id references posts table
+
+** Comment_Votes
+|COLUMN|DATA TYPE|DETAILS|
+|id|Integer|PK, Not null|
+|user_id|Integer| Not null, FK|
+|comment_id|Integer| Not null, FK|
+|vote_type|Boolean|Not null|
+
+- user_id references users table
+- comment_id references comments table
