@@ -1,3 +1,1 @@
-
-![Said it](https://user-images.githubusercontent.com/94084333/163011989-1de23dd8-1995-44ab-98ed-7dff1f97ce89.png)
-
+![Said it](https://user-images.githubusercontent.com/94084333/163016189-df4c6ac1-53fc-4b6b-b5c7-4d239ea091db.png)
