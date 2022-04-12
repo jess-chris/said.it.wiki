@@ -28,3 +28,8 @@
  * Logged in users can 'upvote' or 'downvote' a post or comment.
  * Users can see a score of votes left by other users.
  * Logged in users can change their vote, or just remove it.
+
+# Bonus
+ * Search functionality
+ * AWS
+ * Direct Messaging
