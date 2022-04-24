@@ -15,7 +15,7 @@
  * Users can see posts by other users inside of a community or main page.
  * Logged in users can edit their posts they have previously made.
  * Logged in users can delete their posts.
- * Users that have text to speech enabled can press a button to hear the post.
+ * Users that have text to speech enabled can press a button to hear the post title.
 
 # Comments 
  * Logged in users can create a comment on any post.
